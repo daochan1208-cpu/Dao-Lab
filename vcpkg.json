@@ -1,0 +1,10 @@
+{
+  "name": "lab-equipment-system",
+  "version": "1.0.0",
+  "dependencies": [
+    "libpqxx",
+    "nlohmann-json",
+    "cpp-httplib"
+  ],
+  "builtin-baseline": "c3d2e6f8e7b3a2e8c913c8ab7e2a43ff5ab32251"
+}
